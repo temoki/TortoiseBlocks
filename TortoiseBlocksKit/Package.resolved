@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/temoki/TortoiseGraphics2",
       "state" : {
-        "revision" : "127b441bb6b961b789d3ed3b90773642e03f451e",
-        "version" : "2.2.0"
+        "revision" : "6b8b65288eb54108ddb8cc849ab659c87b462c43",
+        "version" : "2.3.0"
       }
     }
   ],
